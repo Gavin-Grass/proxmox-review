@@ -1,20 +1,20 @@
 {
   "site": {
     "title": "Proxmox Review Board",
-    "generated_at": "2026-12-17T13:48:58Z",
+    "generated_at": "2026-12-17T14:48:59Z",
     "node_label": "Gavin'sProxMox",
     "privacy_mode": "sanitized-static-report",
-    "overall_status": "ok"
+    "overall_status": "warning"
   },
   "summary": {
-    "cpu_percent": 12,
+    "cpu_percent": 8,
     "cpu_cores": 8,
-    "load": [2.46, 2.74, 2.55],
-    "uptime": "28d 13h 11m",
+    "load": [3.56, 2.73, 2.55],
+    "uptime": "28d 14h 11m",
     "memory": {
-      "used_bytes": 12493115392,
+      "used_bytes": 12868341760,
       "total_bytes": 33484517376,
-      "used_percent": 37
+      "used_percent": 38
     },
     "swap": {
       "enabled": true,
@@ -23,12 +23,12 @@
       "used_percent": 0
     },
     "root_fs": {
-      "used_bytes": 18577694720,
+      "used_bytes": 18567966720,
       "total_bytes": 72722055168,
-      "available_bytes": 50403463168,
+      "available_bytes": 50413191168,
       "used_percent": 27
     },
-    "filesystems_above_threshold": 0,
+    "filesystems_above_threshold": 1,
     "virtual_machines": {
       "running": 0,
       "total": 0
@@ -47,7 +47,7 @@
     }
   },
   "alerts": [
-    "No active threshold alerts"
+    "1 filesystem(s) are at or above 85% usage"
   ],
   "privacy": [
     "Hostnames, FQDNs, IPs, MAC addresses, serial numbers, and usernames are excluded.",
