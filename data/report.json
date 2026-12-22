@@ -1,41 +1,41 @@
 {
   "site": {
     "title": "Proxmox Review Board",
-    "generated_at": "2026-12-22T00:36:11Z",
+    "generated_at": "2026-12-22T01:36:11Z",
     "node_label": "Gavin'sProxMox",
     "privacy_mode": "sanitized-static-report",
-    "overall_status": "warning"
+    "overall_status": "ok"
   },
   "summary": {
-    "cpu_percent": 10,
+    "cpu_percent": 2,
     "cpu_cores": 8,
-    "load": [4.88, 6.11, 6.36],
-    "uptime": "0d 16h 0m",
+    "load": [1.74, 2.10, 3.00],
+    "uptime": "0d 17h 0m",
     "memory": {
-      "used_bytes": 11316674560,
+      "used_bytes": 9559883776,
       "total_bytes": 33484513280,
-      "used_percent": 33
+      "used_percent": 28
     },
     "swap": {
       "enabled": true,
-      "used_bytes": 60149760,
+      "used_bytes": 60108800,
       "total_bytes": 8589930496,
       "used_percent": 0
     },
     "root_fs": {
-      "used_bytes": 24462442496,
+      "used_bytes": 24462848000,
       "total_bytes": 72722055168,
-      "available_bytes": 44518715392,
+      "available_bytes": 44518309888,
       "used_percent": 36
     },
-    "filesystems_above_threshold": 1,
+    "filesystems_above_threshold": 0,
     "virtual_machines": {
       "running": 0,
       "total": 0
     },
     "containers": {
-      "running": 19,
-      "total": 19
+      "running": 17,
+      "total": 17
     },
     "zfs": {
       "unhealthy": 0,
@@ -47,7 +47,7 @@
     }
   },
   "alerts": [
-    "1 filesystem(s) are at or above 85% usage"
+    "No active threshold alerts"
   ],
   "privacy": [
     "Hostnames, FQDNs, IPs, MAC addresses, serial numbers, and usernames are excluded.",
