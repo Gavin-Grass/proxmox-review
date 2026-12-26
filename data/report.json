@@ -1,31 +1,31 @@
 {
   "site": {
     "title": "Proxmox Review Board",
-    "generated_at": "2026-12-26T06:37:40Z",
+    "generated_at": "2026-12-26T07:37:41Z",
     "node_label": "Gavin'sProxMox",
     "privacy_mode": "sanitized-static-report",
     "overall_status": "warning"
   },
   "summary": {
-    "cpu_percent": 9,
+    "cpu_percent": 0,
     "cpu_cores": 8,
-    "load": [0.61, 0.57, 0.66],
-    "uptime": "4d 22h 1m",
+    "load": [0.16, 0.15, 0.16],
+    "uptime": "4d 23h 1m",
     "memory": {
-      "used_bytes": 20714786816,
+      "used_bytes": 20996182016,
       "total_bytes": 33484513280,
-      "used_percent": 61
+      "used_percent": 62
     },
     "swap": {
       "enabled": true,
-      "used_bytes": 3635068928,
+      "used_bytes": 3633336320,
       "total_bytes": 8589930496,
       "used_percent": 42
     },
     "root_fs": {
-      "used_bytes": 26467717120,
+      "used_bytes": 26467954688,
       "total_bytes": 72722055168,
-      "available_bytes": 42513440768,
+      "available_bytes": 42513203200,
       "used_percent": 39
     },
     "filesystems_above_threshold": 0,
