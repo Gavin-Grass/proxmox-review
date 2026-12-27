@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Proxmox Review Board",
-    "generated_at": "2026-12-27T09:38:07Z",
+    "generated_at": "2026-12-27T10:38:08Z",
     "node_label": "Gavin'sProxMox",
     "privacy_mode": "sanitized-static-report",
     "overall_status": "warning"
@@ -9,23 +9,23 @@
   "summary": {
     "cpu_percent": 0,
     "cpu_cores": 8,
-    "load": [0.58, 0.61, 0.54],
-    "uptime": "6d 1h 2m",
+    "load": [1.19, 1.07, 0.84],
+    "uptime": "6d 2h 2m",
     "memory": {
-      "used_bytes": 22978297856,
+      "used_bytes": 21805998080,
       "total_bytes": 33484513280,
-      "used_percent": 68
+      "used_percent": 65
     },
     "swap": {
       "enabled": true,
-      "used_bytes": 3282403328,
+      "used_bytes": 3217727488,
       "total_bytes": 8589930496,
-      "used_percent": 38
+      "used_percent": 37
     },
     "root_fs": {
-      "used_bytes": 26472787968,
+      "used_bytes": 26467315712,
       "total_bytes": 72722055168,
-      "available_bytes": 42508369920,
+      "available_bytes": 42513842176,
       "used_percent": 39
     },
     "filesystems_above_threshold": 0,
@@ -47,7 +47,7 @@
     }
   },
   "alerts": [
-    "Swap usage is above threshold: 38%"
+    "Swap usage is above threshold: 37%"
   ],
   "privacy": [
     "Hostnames, FQDNs, IPs, MAC addresses, serial numbers, and usernames are excluded.",
