@@ -1,31 +1,31 @@
 {
   "site": {
     "title": "Proxmox Review Board",
-    "generated_at": "2026-12-30T09:39:19Z",
+    "generated_at": "2026-12-30T10:39:20Z",
     "node_label": "Gavin'sProxMox",
     "privacy_mode": "sanitized-static-report",
     "overall_status": "warning"
   },
   "summary": {
-    "cpu_percent": 0,
+    "cpu_percent": 4,
     "cpu_cores": 8,
-    "load": [0.44, 0.32, 0.25],
-    "uptime": "9d 1h 3m",
+    "load": [0.17, 0.43, 0.48],
+    "uptime": "9d 2h 3m",
     "memory": {
-      "used_bytes": 21113417728,
+      "used_bytes": 20497719296,
       "total_bytes": 33484513280,
-      "used_percent": 63
+      "used_percent": 61
     },
     "swap": {
       "enabled": true,
-      "used_bytes": 3249848320,
+      "used_bytes": 3270631424,
       "total_bytes": 8589930496,
-      "used_percent": 37
+      "used_percent": 38
     },
     "root_fs": {
-      "used_bytes": 26471882752,
+      "used_bytes": 26466557952,
       "total_bytes": 72722055168,
-      "available_bytes": 42509275136,
+      "available_bytes": 42514599936,
       "used_percent": 39
     },
     "filesystems_above_threshold": 1,
@@ -47,7 +47,7 @@
     }
   },
   "alerts": [
-    "Swap usage is above threshold: 37%",
+    "Swap usage is above threshold: 38%",
     "1 filesystem(s) are at or above 85% usage"
   ],
   "privacy": [
